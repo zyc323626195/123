@@ -1,0 +1,19 @@
+build/
+.tools/
+*.o
+*.d
+*.su
+*.log
+*.map
+*.elf
+*.bin
+*.hex
+*.dis
+__pycache__/
+.venv/
+*.gif.tmp
+
+# the deliverable ELF and its disassembly/map are committed on purpose
+!prebuilt/firmware.elf
+!prebuilt/firmware.dis
+!prebuilt/firmware.map
