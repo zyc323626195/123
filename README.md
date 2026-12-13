@@ -161,6 +161,17 @@ qemu-system-arm -M mps2-an385 -cpu cortex-m3 -nographic -serial mon:stdio \
 
 ---
 
-## 七、许可
+## 七、发布到 GitHub
+
+```bash
+git remote add origin https://github.com/<你的账号>/cortex-m3-baremetal-mps2.git
+git branch -M main
+git push -u origin main
+```
+
+仓库需要设为 **public**（题目要求考核人员可访问）。`.gitignore` 已排除
+`.tools/`（本地工具链约 2.4 GB）与 `build/`，提交体积只有几 MB。
+
+## 八、许可
 
 代码为本次考核原创，可自由参考。

@@ -92,7 +92,7 @@ all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).bin $(BUILD_DIR)/$(TARGET
 build: all
 
 $(BUILD_DIR):
-	@mkdir -p $@ 2>nul || (mkdir -p $@)
+	@mkdir -p $@
 
 $(BUILD_DIR)/%.o: $(SRC_DIR)/%.c | $(BUILD_DIR)
 	@echo "  CC      $<"
@@ -144,6 +144,10 @@ debug: $(BUILD_DIR)/$(TARGET).elf
 
 gdb: $(BUILD_DIR)/$(TARGET).elf
 	@$(GDB) $< -ex "target remote :1234"
+
+# Re-record docs/images/demo.gif from a real run of the firmware.
+demo: $(BUILD_DIR)/$(TARGET).elf
+	@python3 tools/record_demo.py --keep-log || python tools/record_demo.py --keep-log
 
 clean:
 	@rm -rf $(BUILD_DIR)
