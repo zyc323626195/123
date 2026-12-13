@@ -85,7 +85,7 @@ OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 DEPS := $(OBJECTS:.o=.d)
 
 # =============================================================================
-.PHONY: all run build size clean disasm help
+.PHONY: all run run-capture build size clean disasm help demo debug gdb
 
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).bin $(BUILD_DIR)/$(TARGET).hex disasm size
 

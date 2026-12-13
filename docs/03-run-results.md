@@ -28,7 +28,9 @@ Memory region         Used Size  Region Size  %age Used
 
 * `.isr_vector` 大小 `0xC0` = 192 字节 = 16 个架构异常 + 32 个外部中断；
 * 向量表第 0 个字 = `0x20400000`（初始 MSP = RAM 顶端），第 1 个字 =
-  `0x00000dd5` 一类的奇数值（`Reset_Handler`，bit0=1 表示 Thumb）；
+  `0x00000f31`（`Reset_Handler`，bit0=1 表示 Thumb），第 3 个字 =
+  `0x00000c5d`（`HardFault_Handler`），IRQ 项全部指向 `0x00000ce3`
+  （`Default_Handler`）；
 * `.data` 的 VMA = `0x20000000`，LMA = `0x000020a4`（在代码区内），所以启动时
   必须搬运；
 * `arm-none-eabi-objdump -d build/firmware.elf | grep -i bkpt` **无输出**，
