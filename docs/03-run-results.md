@@ -53,6 +53,9 @@ Memory region         Used Size  Region Size  %age Used
 ==============================================================
 ```
 
+> SUM 表里的 `0xFFFFFFFF` 是**哨兵值**：表示"该检查在这一侧没有有意义的数值"
+> （例如地址译码在真实片上应当是"访问直接 fault"，没有数据可读）。
+
 ## 3.4 完整串口输出
 
 原始日志：[`build/console.log`](../build/console.log)（构建产物，不入库）与
