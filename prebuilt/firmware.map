@@ -1,0 +1,336 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .bss           0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .data          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .bss           0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_macro   0x00000000      0xad8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_macro   0x00000000      0x34e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .data          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_macro   0x00000000      0xad8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_macro   0x00000000      0x34e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_macro   0x00000000      0x1b4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .data          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .bss           0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_macro   0x00000000      0xad8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_macro   0x00000000      0x34e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_macro   0x00000000      0x1b4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .group         0x00000000        0xc C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .data          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_macro   0x00000000      0xad8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_macro   0x00000000      0x34e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .text          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+ .data          0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+ .bss           0x00000000        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CODE             0x00000000         0x00400000         xr
+RAM              0x20000000         0x00400000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+LOAD C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+LOAD C:/Users/zhuyucheng/Documents/deepseek-harness/default-workspace/cortex-m3-baremetal-mps2/.tools/gcc/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+                0x20400000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000000                        _Min_Heap_Size = 0x0
+                0x00002000                        _Min_Stack_Size = 0x2000
+
+.isr_vector     0x00000000       0xc0
+                0x00000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+                0x00000000                g_vectors
+                0x000000c0                        . = ALIGN (0x4)
+
+.text           0x000000c0      0xec0
+                0x000000c0                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x000000c0      0x354 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+                0x0000010c                console_set_putc
+                0x00000124                printf
+                0x000003f4                puts
+ .text          0x00000414      0x608 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+                0x00000424                detect_check_exec_rate
+                0x00000654                detect_check_debug_block
+                0x0000076c                detect_check_address_decode
+                0x000008b0                detect_fingerprint
+                0x000009b4                detect_verdict_name
+                0x000009d8                detect_conclude
+ .text          0x00000a1c      0x2d8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+                0x00000a4c                fatal_halt
+                0x00000a5c                halt_forever
+                0x00000a60                hardfault_c
+                0x00000c08                fault_probe_read
+                0x00000c38                fault_probe_last_cfsr
+                0x00000c44                fault_probe_last_hfsr
+                0x00000c50                fault_probe_last_bfar
+                0x00000c5c                HardFault_Handler
+                0x00000c70                MemManage_Handler
+                0x00000c84                BusFault_Handler
+                0x00000c98                UsageFault_Handler
+                0x00000cac                NMI_Handler
+                0x00000cbc                SVC_Handler
+                0x00000cc8                DebugMon_Handler
+                0x00000cd4                PendSV_Handler
+                0x00000ce0                SysTick_Handler
+                0x00000ce2                Default_Handler
+ .text          0x00000cf4        0x4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+                0x00000cf4                SystemInit
+ .text          0x00000cf8       0x84 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+                0x00000cf8                uart_init
+                0x00000d10                uart_tx_ready
+                0x00000d1e                uart_putc
+                0x00000d54                uart_puts
+                0x00000d66                uart_getc_nb
+ *(.text*)
+ .text.startup  0x00000d7c      0x1b4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+                0x00000d7c                main
+ .text.Reset_Handler
+                0x00000f30       0x50 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+                0x00000f30                Reset_Handler
+ *(.glue_7)
+ .glue_7        0x00000f80        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x00000f80        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x00000f80                        . = ALIGN (0x4)
+                0x00000f80                        _etext = .
+
+.vfp11_veneer   0x00000f80        0x0
+ .vfp11_veneer  0x00000f80        0x0 linker stubs
+
+.v4_bx          0x00000f80        0x0
+ .v4_bx         0x00000f80        0x0 linker stubs
+
+.iplt           0x00000f80        0x0
+ .iplt          0x00000f80        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+
+.rodata         0x00000f80     0x117c
+                0x00000f80                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x00000f80       0x22 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ *(.rodata*)
+ .rodata.str1.1
+                0x00000fa2     0x1159 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+                                  0x7 (size before relaxing)
+ .rodata.str1.1
+                0x000020fb        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+                                0x811 (size before relaxing)
+ .rodata.str1.1
+                0x000020fb        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+                                0x4c5 (size before relaxing)
+ .rodata.str1.1
+                0x000020fb        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+                                0x483 (size before relaxing)
+                0x000020fc                        . = ALIGN (0x4)
+ *fill*         0x000020fb        0x1 
+
+.rel.dyn        0x000020fc        0x0
+ .rel.iplt      0x000020fc        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x000020fc        0x0
+                0x000020fc                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x000020fc                        __exidx_end = .
+
+.data           0x20000000        0x4 load address 0x000020fc
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ .data          0x20000000        0x4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ *(.data*)
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        _edata = .
+                0x000020fc                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000004        0x0 load address 0x00002100
+ .igot.plt      0x20000004        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+
+.bss            0x20000004       0x18 load address 0x00002100
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        _sbss = .
+                0x20000004                        __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x20000004       0x14 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .bss           0x20000018        0x4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ *(.bss*)
+ *(COMMON)
+                0x2000001c                        . = ALIGN (0x4)
+                0x2000001c                        _ebss = .
+                0x2000001c                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x2000001c     0x2004 load address 0x00002100
+                0x20000020                        . = ALIGN (0x8)
+ *fill*         0x2000001c        0x4 
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x20000020                        . = (. + _Min_Heap_Size)
+                0x20002020                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000020     0x2000 
+                0x20002020                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x2b
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x2d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .ARM.attributes
+                0x0000002d       0x2d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .ARM.attributes
+                0x0000005a       0x2d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .ARM.attributes
+                0x00000087       0x2d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .ARM.attributes
+                0x000000b4       0x2d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .ARM.attributes
+                0x000000e1       0x21 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+                0x00000001                        ASSERT (((_estack - _ebss) >= _Min_Stack_Size), error: less than 8 KiB of stack space left, reduce .bss)
+                0x00000001                        ASSERT (((_sidata % 0x4) == 0x0), error: .data load address is not word aligned)
+OUTPUT(C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\firmware.elf elf32-littlearm)
+LOAD linker stubs
+LOAD C:/Users/zhuyucheng/Documents/deepseek-harness/default-workspace/cortex-m3-baremetal-mps2/.tools/gcc/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+LOAD C:/Users/zhuyucheng/Documents/deepseek-harness/default-workspace/cortex-m3-baremetal-mps2/.tools/gcc/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD C:/Users/zhuyucheng/Documents/deepseek-harness/default-workspace/cortex-m3-baremetal-mps2/.tools/gcc/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+
+.debug_info     0x00000000     0x23d8
+ .debug_info    0x00000000      0x6c0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_info    0x000006c0      0xe16 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_info    0x000014d6      0x762 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_info    0x00001c38      0x60f C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_info    0x00002247      0x160 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_info    0x000023a7       0x31 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+
+.debug_abbrev   0x00000000      0xba4
+ .debug_abbrev  0x00000000      0x2aa C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_abbrev  0x000002aa      0x34c C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_abbrev  0x000005f6      0x286 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_abbrev  0x0000087c      0x232 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_abbrev  0x00000aae       0xce C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_abbrev  0x00000b7c       0x28 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+
+.debug_loclists
+                0x00000000      0xd69
+ .debug_loclists
+                0x00000000      0x58f C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_loclists
+                0x0000058f      0x660 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_loclists
+                0x00000bef       0xe1 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_loclists
+                0x00000cd0       0x5d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_loclists
+                0x00000d2d       0x3c C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+
+.debug_aranges  0x00000000       0xc8
+ .debug_aranges
+                0x00000000       0x20 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_aranges
+                0x00000020       0x20 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_aranges
+                0x00000040       0x20 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_aranges
+                0x00000060       0x28 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_aranges
+                0x00000088       0x20 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_aranges
+                0x000000a8       0x20 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+
+.debug_rnglists
+                0x00000000      0x111
+ .debug_rnglists
+                0x00000000       0x5f C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_rnglists
+                0x0000005f       0x70 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_rnglists
+                0x000000cf       0x42 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+
+.debug_macro    0x00000000     0x1351
+ .debug_macro   0x00000000       0x41 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_macro   0x00000041      0xad8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_macro   0x00000b19       0x58 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_macro   0x00000b71      0x34e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_macro   0x00000ebf       0x5d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_macro   0x00000f1c      0x1b4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_macro   0x000010d0       0x41 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_macro   0x00001111       0x55 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_macro   0x00001166       0x3d C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_macro   0x000011a3      0x1ae C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+
+.debug_line     0x00000000     0x174e
+ .debug_line    0x00000000      0x656 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_line    0x00000656      0x7a9 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_line    0x00000dff      0x465 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_line    0x00001264      0x274 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_line    0x000014d8      0x20e C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+ .debug_line    0x000016e6       0x68 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+
+.debug_str      0x00000000     0x4909
+ .debug_str     0x00000000     0x4909 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+                               0x3bd5 (size before relaxing)
+ .debug_str     0x00004909        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+                               0x4467 (size before relaxing)
+ .debug_str     0x00004909        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+                               0x4389 (size before relaxing)
+ .debug_str     0x00004909        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+                               0x4395 (size before relaxing)
+ .debug_str     0x00004909        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+                               0x41dd (size before relaxing)
+ .debug_str     0x00004909        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
+                                 0xde (size before relaxing)
+
+.comment        0x00000000       0x39
+ .comment       0x00000000       0x39 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+                                 0x3a (size before relaxing)
+ .comment       0x00000039        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+                                 0x3a (size before relaxing)
+ .comment       0x00000039        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+                                 0x3a (size before relaxing)
+ .comment       0x00000039        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+                                 0x3a (size before relaxing)
+ .comment       0x00000039        0x0 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+                                 0x3a (size before relaxing)
+
+.debug_frame    0x00000000      0x3d4
+ .debug_frame   0x00000000       0xb8 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\console.o
+ .debug_frame   0x000000b8       0xf4 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\detection.o
+ .debug_frame   0x000001ac      0x170 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\faults.o
+ .debug_frame   0x0000031c       0x48 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\main.o
+ .debug_frame   0x00000364       0x70 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\uart.o
+
+.debug_line_str
+                0x00000000       0xc2
+ .debug_line_str
+                0x00000000       0xc2 C:\Users\zhuyucheng\Documents\deepseek-harness\default-workspace\cortex-m3-baremetal-mps2\build\startup.o
