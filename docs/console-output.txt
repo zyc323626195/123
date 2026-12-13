@@ -1,0 +1,86 @@
+
+==============================================================
+ MPS2-AN385 bare-metal firmware  |  ARM Cortex-M3 @ 25 MHz
+ hand written vectors + linker script, no SDK / HAL / RTOS
+ built Dec 13 2026 21:42:28 with 15.2.1 20251203
+==============================================================
+
+[BOOT] reset vector table @ 0x00000000
+[BOOT] initial MSP  = 0x20400000 (top of RAM)
+[BOOT] .data        = 0x20000000..0x20000004  (load image 0x000020fc)
+[BOOT] .bss         = 0x20000004..0x2000001c  (zeroed)
+[BOOT] .text ends   = 0x00000f80
+[BOOT] SCB_VTOR     = 0x00000000
+[BOOT] UART0        = 0x40004000, BAUDDIV=14 (115200 baud)
+[BOOT] semihosting  : not used (no BKPT 0xAB in this image)
+
+[RUN] environment detection
+
+   [CHECK 1] execution rate probe
+      raw  SYST_CALIB                     = 0x0000270f
+      decoded  CALIB.TENMS       = 9999
+      decoded  reference clock   = 1000000 Hz
+      raw  SYST_CVR start (last run)      = 0x00ffcf1a
+      raw  SYST_CVR end (last run)        = 0x00ffc4c3
+      reference ticks per run   : 3535 2708 2677 2678 2647
+      run-to-run spread         : 888/2647 ticks (33.54%)
+      raw  best run in SYSCLK cycles      = 0x0001027f
+      work         : 200000 instructions (100000 iterations x 2)
+      measured     : 3.022 instructions per SYSCLK cycle
+      -> IMPOSSIBLE on silicon: an ARMv7-M core retires at
+         most 1 instruction per SYSCLK cycle, measured 3.022
+         i.e. the emulated core is 3.022x faster than the
+         25 MHz clock it claims to run from
+         (and a real core is deterministic: 0% spread, not 33.54%)
+   [CHECK 2] debug extension probe (DEMCR / DWT)
+      raw  DEMCR before                   = 0x00000000
+      raw  DEMCR after (|TRCENA)          = 0x00000000
+      raw  DWT_CTRL after (|CYCCNTENA)    = 0x00000000
+      raw  DWT_CYCCNT after busy loop     = 0x00000000
+      TRCENA latched      = no
+      CYCCNTENA latched   = no
+      CYCCNT running      = no
+      -> debug block absent: writes dropped, counter frozen
+         a real Cortex-M3 latches TRCENA/CYCCNTENA and counts
+   [CHECK 3] address decoding probe (unmapped / reserved)
+      probe 0x10000000 (unmapped)     -> returned data value=0x00000000
+      probe 0x40030000 (reserved 4)   -> returned data value=0x00000000
+      -> 2 of 2 accesses did NOT abort: the memory map is
+         answered by something that decodes everything
+
+   [INFO] environment fingerprint (no judgement, raw registers)
+      raw  SCB_CPUID                      = 0x410fc231
+      raw  SCB_VTOR                       = 0x00000000
+      raw  SCB_CCR                        = 0x00000200
+      raw  SCB_SHCSR                      = 0x00000000
+      raw  NVIC_ICTR                      = 0x00000000
+      raw  MPU_TYPE                       = 0x00000800
+      raw  MPU_CTRL                       = 0x00000000
+      raw  UART STATE                     = 0x00000000
+      raw  UART CTRL                      = 0x00000003
+      raw  UART BAUDDIV                   = 0x0000000e
+      raw  FPGAIO LED                     = 0x00000000
+      raw  FPGAIO BUTTON                  = 0x00000000
+      raw  SCC ID                         = 0x00000000
+      raw  AHB GPIO0 DATA (wrote A5A5A5A5) = 0x00000000
+      note: MPU_TYPE reads 0x00000800 here, and QEMU *does* model an
+            8 region MPU - this is why an MPU based check was
+            rejected, see docs/05-failed-attempts.md
+
+[SUM] per-check verdicts
+      execution rate   : emulator    (observed 0x00000bce)
+                         expected on real AN385 = 0x000001f4, on QEMU = 0xffffffff
+      debug block      : emulator    (observed 0x00000000)
+                         expected on real AN385 = 0x00000001, on QEMU = 0x00000000
+      address decode   : emulator    (observed 0x00000000)
+                         expected on real AN385 = 0xffffffff, on QEMU = 0x00000000
+
+==============================================================
+ VERDICT: EMULATOR (QEMU)
+==============================================================
+ The independent checks agree: this is a software model.
+ No ARMv7-M core retires more than one instruction per cycle,
+ a real M3 latches DEMCR.TRCENA and runs DWT_CYCCNT, and an
+ unmapped address must raise a BusFault instead of reading 0.
+
+ done - halting (send SIGINT / Ctrl-C to leave QEMU)
